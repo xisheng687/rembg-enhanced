@@ -1,0 +1,9 @@
+# Core dependencies
+rembg>=2.0.50
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Optional: For better performance
+# torch>=2.0.0  # Uncomment if you want GPU acceleration
+# onnxruntime-gpu>=1.16.0  # Uncomment for GPU support
